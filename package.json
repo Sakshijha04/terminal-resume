@@ -1,0 +1,15 @@
+{
+  "name": "jhasak",
+  "version": "1.0.4",
+  "description": "Terminal resume for Sakshi Jha",
+  "main": "index.js",
+  "bin": {
+    "jhasak": "index.js"
+  },
+  "author": "Sakshi Jha",
+  "license": "ISC",
+  "publishConfig": {
+  "access": "public"
+}
+
+}
